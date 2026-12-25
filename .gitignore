@@ -1,0 +1,17 @@
+# local credentials and configuration (never publish)
+*.dpapi
+profile*
+*.log
+*.json
+*.db
+.env*
+*.key
+*.pem
+xray.exe
+geoip.dat
+geosite.dat
+dist/
+*.exe
+*.user
+.vs/
+
